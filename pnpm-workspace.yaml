@@ -1,0 +1,3 @@
+allowBuilds:
+  '@parcel/watcher': false # нативный watcher, транзитивная зависимость; JS-фолбэк достаточен
+  '@swc/core': false # бинарник приходит optionalDependency, postinstall не нужен для плагина Vite
