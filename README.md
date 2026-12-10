@@ -69,8 +69,8 @@ src/
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/tmdb-kinopoisk.git
-cd tmdb-kinopoisk
+git clone https://github.com/your-username/bf-04-tmdb-kinopoisk.git
+cd bf-04-tmdb-kinopoisk
 pnpm install
 ```
 
